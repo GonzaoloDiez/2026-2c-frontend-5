@@ -1,0 +1,22 @@
+{
+  "short_name": "Código a Voluntad",
+  "name": "Código a Voluntad",
+  "description": "Conectamos a colectivos que necesitan software con personas que saben hacerlo.",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48 32x32 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#087b6d",
+  "background_color": "#f7f7f2"
+}

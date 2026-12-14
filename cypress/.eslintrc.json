@@ -1,0 +1,12 @@
+{
+    "env": { "mocha": true },
+    "globals": {
+        "cy": "readonly",
+        "Cypress": "readonly",
+        "expect": "readonly",
+        "assert": "readonly"
+    },
+    "rules": {
+        "no-unused-expressions": "off"
+    }
+}
